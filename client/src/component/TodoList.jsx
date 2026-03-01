@@ -135,7 +135,7 @@ const TodoList = () => {
             className="w-full p-2 text-white bg-gray-700 border border-gray-600 rounded"
           >
             <option>All</option>
-            <option>Not Started</option>
+            <option>Not yet</option>
             <option>In Progress</option>
             <option>Completed</option>
           </select>
